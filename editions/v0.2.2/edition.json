@@ -1,0 +1,18 @@
+{
+  "title": "腎囊醫訣",
+  "series": "10.5281/zenodo.24147497",
+  "version": "0.2.2",
+  "source_doi": "10.5281/zenodo.24149581",
+  "source_zip_sha256": "812853a0bd540baea462b5ddec07309fb5242456b97554480a2f83e0414d736b",
+  "source_document_sha256": "bbaa5fd16f42074e2d4e78d660100b3485e1c1e6160de84509d8b58cf0bae292",
+  "editor": "曲宸宇 / Chu, Chen-Yu",
+  "orcid": "0009-0003-9738-6914",
+  "offset_basis": "zero-based Unicode codepoints, end-exclusive. Page number is the one-based index in the archived page list.",
+  "coverage": "AI targeted review of listed loci only. No human or expert review.",
+  "applied": 8,
+  "pending": 0,
+  "units": 6267,
+  "pages": 497,
+  "characters": 95769,
+  "overlay_sha256": "56c891b475708b992c86a9a55b51a108484137f7e7410e236556e9bfbf39ac79"
+}

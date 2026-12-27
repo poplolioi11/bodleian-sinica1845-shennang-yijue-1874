@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Cite the specific version and its source witness."
+type: dataset
+title: "腎囊醫訣(1874;Bodleian Sinica 1845) / Shen nang yi jue: Transcription dataset"
+version: "0.2.2"
+authors:
+  - family-names: "Chu"
+    given-names: "Chen-Yu"
+    orcid: "https://orcid.org/0009-0003-9738-6914"
+url: "https://doi.org/10.5281/zenodo.24147497"

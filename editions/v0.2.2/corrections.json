@@ -1,0 +1,199 @@
+{
+  "title": "腎囊醫訣",
+  "series": "10.5281/zenodo.24147497",
+  "version": "0.2.2",
+  "source_doi": "10.5281/zenodo.24149581",
+  "source_zip_sha256": "812853a0bd540baea462b5ddec07309fb5242456b97554480a2f83e0414d736b",
+  "source_document_sha256": "bbaa5fd16f42074e2d4e78d660100b3485e1c1e6160de84509d8b58cf0bae292",
+  "editor": "曲宸宇 / Chu, Chen-Yu",
+  "orcid": "0009-0003-9738-6914",
+  "offset_basis": "zero-based Unicode codepoints, end-exclusive. Page number is the one-based index in the archived page list.",
+  "coverage": "AI targeted review of listed loci only. No human or expert review.",
+  "entries": [
+    {
+      "id": "C001",
+      "source_image_sha256": "f9ba5cf7e275c89298322bd159be2306666056414c2a0513544d47042724cd8e",
+      "page": 364,
+      "unit": "b02-f087-L-c09",
+      "position": {
+        "old": [
+          5,
+          7
+        ],
+        "new": [
+          5,
+          6
+        ]
+      },
+      "decision": "採用",
+      "kind": "改字",
+      "before": "纍纍",
+      "after": "麤",
+      "alternative": null,
+      "evidence": "形與不之間僅一字，三鹿上一下二疊寫。與卷二第44葉右第4欄「分惟其麤硬」同形。原錄分成兩字，據圖合為麤。",
+      "review": "AI 定點回看，未經真人校訂"
+    },
+    {
+      "id": "C002",
+      "source_canvas": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/713500d6-3262-46bf-8e41-36455f48cc74.json",
+      "page": 88,
+      "unit": "b01-f047-L-c09",
+      "position": {
+        "old": [
+          19,
+          20
+        ],
+        "new": [
+          19,
+          20
+        ]
+      },
+      "decision": "採用",
+      "kind": "改字",
+      "before": "二",
+      "after": "一",
+      "alternative": null,
+      "evidence": "併入已發行 0.2.1 訂正附檔第 24 號，核對底版雜湊、原讀與圖面定位。",
+      "review": "保留前次裁定"
+    },
+    {
+      "id": "C003",
+      "source_canvas": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/4031e71a-5faa-4217-b98d-35cbfbd96d9d.json",
+      "page": 396,
+      "unit": "b03-f003-L-c03",
+      "position": {
+        "old": [
+          6,
+          7
+        ],
+        "new": [
+          6,
+          7
+        ]
+      },
+      "decision": "採用",
+      "kind": "改字",
+      "before": "硼",
+      "after": "碍",
+      "alternative": null,
+      "evidence": "併入已發行 0.2.1 訂正附檔第 27 號，核對底版雜湊、原讀與圖面定位。",
+      "review": "保留前次裁定"
+    },
+    {
+      "id": "C004",
+      "source_canvas": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/2fd0fe48-552b-4504-9fdb-2282584714ad.json",
+      "page": 13,
+      "unit": "b01-f010-R-c05",
+      "position": {
+        "old": [
+          3,
+          5
+        ],
+        "new": [
+          3,
+          5
+        ]
+      },
+      "decision": "採用",
+      "kind": "改字",
+      "before": "腎乳",
+      "after": "胯孔",
+      "alternative": null,
+      "evidence": "併入已發行 0.2.1 訂正附檔第 29 號，核對底版雜湊、原讀與圖面定位。",
+      "review": "保留前次裁定"
+    },
+    {
+      "id": "C005",
+      "source_canvas": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/84f731ad-6120-4f1e-a78a-7d5c4dde12fc.json",
+      "page": 41,
+      "unit": "b01-f024-R-c05",
+      "position": {
+        "old": [
+          0,
+          1
+        ],
+        "new": [
+          0,
+          1
+        ]
+      },
+      "decision": "採用",
+      "kind": "改字",
+      "before": "曾",
+      "after": "會",
+      "alternative": null,
+      "evidence": "併入已發行 0.2.1 訂正附檔第 31 號，核對底版雜湊、原讀與圖面定位。",
+      "review": "保留前次裁定"
+    },
+    {
+      "id": "C006",
+      "source_canvas": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/ec06d988-2e15-4efa-b551-97b78c6042d9.json",
+      "page": 280,
+      "unit": "b02-f045-L-c02",
+      "position": {
+        "old": [
+          5,
+          6
+        ],
+        "new": [
+          5,
+          6
+        ]
+      },
+      "decision": "採用",
+      "kind": "改字",
+      "before": "螺",
+      "after": "蜞",
+      "alternative": null,
+      "evidence": "併入已發行 0.2.1 訂正附檔第 33 號，核對底版雜湊、原讀與圖面定位。",
+      "review": "保留前次裁定"
+    },
+    {
+      "id": "C007",
+      "source_canvas": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/ce9a96d7-5571-4f24-9064-4ad999defbdc.json",
+      "page": 394,
+      "unit": "b02-f102-L-c08",
+      "position": {
+        "old": [
+          15,
+          16
+        ],
+        "new": [
+          15,
+          16
+        ]
+      },
+      "decision": "採用",
+      "kind": "改字",
+      "before": "螺",
+      "after": "蜞",
+      "alternative": null,
+      "evidence": "併入已發行 0.2.1 訂正附檔第 33 號，核對底版雜湊、原讀與圖面定位。",
+      "review": "保留前次裁定"
+    },
+    {
+      "id": "C008",
+      "source_canvas": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/580f311c-f32f-4b0f-8576-8be710097bc1.json",
+      "page": 5,
+      "unit": "b01-f005-L-r25-zh",
+      "position": {
+        "old": [
+          19,
+          20
+        ],
+        "new": [
+          19,
+          20
+        ]
+      },
+      "decision": "採用",
+      "kind": "改字",
+      "before": "沆",
+      "after": "吮",
+      "alternative": null,
+      "evidence": "併入已發行 0.2.1 訂正附檔第 36 號，核對底版雜湊、原讀與圖面定位。",
+      "review": "保留前次裁定"
+    }
+  ],
+  "overlay_sha256": "56c891b475708b992c86a9a55b51a108484137f7e7410e236556e9bfbf39ac79"
+}
